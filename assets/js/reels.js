@@ -81,7 +81,7 @@ var REELS_BY_CASE = {
   'lewkin': [
     { platform: 'tiktok', id: '7705546549559938317', user: 'itsjudyshin', title: 'Video one', meta: 'Advent Calendar' },
     { platform: 'tiktok', id: '7705507821420432670', user: 'heyitsmelaura_lou', title: 'Video two', meta: 'Advent Calendar' },
-    undefined, // Advent Calendar · Video three — not added yet, keeps the slots below lined up
+    { platform: 'tiktok', id: '7712907219590794535', user: 'izoriaa_', title: 'Video three', meta: 'Advent Calendar' },
     { platform: 'tiktok', id: '7707091674450709791', user: 'melguber', title: 'Video four', meta: 'Black Friday' },
     { platform: 'tiktok', id: '7705697961975663879', user: 'rosiefleurrs', title: 'Video five', meta: 'Black Friday' },
     { platform: 'tiktok', id: '7705816498291494151', user: 'tjargaille', title: 'Video six', meta: 'Black Friday' },
